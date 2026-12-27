@@ -85881,5 +85881,12 @@
     "author": "Christopher Baird",
     "description": "Send the dated tasks in your notes to your calendar. One payment, no subscription. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "norwaychris1/due-dates-to-calendar"
+  },
+  {
+    "id": "bigbboy-agent-pulse-ui",
+    "name": "BigBBoy Agent Pulse UI",
+    "author": "orchidboy92jerry",
+    "description": "Real-time multi-agent pulse beams, live dynamic bot ranking, 6-dimension node telemetry, and real bot avatars overlaid directly on the native Graph View.",
+    "repo": "orchidboyjerry-coder/bigbboy-agent-pulse-ui"
   }
 ]
